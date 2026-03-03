@@ -1,0 +1,4648 @@
+{
+	"info": {
+		"_postman_id": "e9eda99d-9418-455b-b49a-5fc14cc9fac9",
+		"name": "Hausly",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "39706911"
+	},
+	"item": [
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"email\":\"testhost@gmail.com\",\"password\":\"12345678\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}login"
+			},
+			"response": []
+		},
+		{
+			"name": "host & user_login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"email\":\"testbymustak@gmail.com\",\"password\":\"12345678\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}user_login"
+			},
+			"response": []
+		},
+		{
+			"name": "logout",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"email\":\"fuadhasanfahim.rko@gmail.com\",\"password\":\"12345678\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}logout"
+			},
+			"response": []
+		},
+		{
+			"name": "host_register",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "company_name",
+							"value": "ACI Center",
+							"type": "text"
+						},
+						{
+							"key": "business_address",
+							"value": "ACI Centre 245, Tejgaon Industrial Area, Dhaka-1208, Bangladesh.",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "ACI Centre 245, Tejgaon Industrial Area, Dhaka-1208, Bangladesh.",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "country",
+							"value": "Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "post_code",
+							"value": "3535",
+							"type": "text"
+						},
+						{
+							"key": "website",
+							"value": "hoster.com",
+							"type": "text"
+						},
+						{
+							"key": "first_name",
+							"value": "Rifat",
+							"type": "text"
+						},
+						{
+							"key": "last_name",
+							"value": "Fahim",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "rifat@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "phone",
+							"value": "01831712585",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}host_register"
+			},
+			"response": []
+		},
+		{
+			"name": "user_register",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "full_name",
+							"value": "Milan Hossain",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "milan@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "12345678",
+							"type": "text"
+						},
+						{
+							"key": "date_of_birth",
+							"value": "1993-12-07",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "Mirpur, Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "language_id",
+							"value": "1",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}user_register"
+			},
+			"response": []
+		},
+		{
+			"name": "user_update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "full_name",
+							"value": "Milan Hossain",
+							"type": "text"
+						},
+						{
+							"key": "email",
+							"value": "milan@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "date_of_birth",
+							"value": "1993-12-07",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "Mirpur-12, Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "language_id",
+							"value": "2",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}user_update/27"
+			},
+			"response": []
+		},
+		{
+			"name": "country/search",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}country/search?term=Ba",
+					"host": [
+						"{{base_url}}country"
+					],
+					"path": [
+						"search"
+					],
+					"query": [
+						{
+							"key": "term",
+							"value": "Ba"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "cities",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}cities"
+			},
+			"response": []
+		},
+		{
+			"name": "cities",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "status",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "4",
+							"type": "text"
+						},
+						{
+							"key": "image_path",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						}
+					]
+				},
+				"url": "{{base_url}}cities"
+			},
+			"response": []
+		},
+		{
+			"name": "cities/{id}",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": []
+				},
+				"url": "{{base_url}}cities/1"
+			},
+			"response": []
+		},
+		{
+			"name": "cities/{id}",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "_method",
+							"value": "PUT",
+							"type": "text"
+						},
+						{
+							"key": "name",
+							"value": "Dhakka",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "image_path",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "status",
+							"value": "1",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}cities/1"
+			},
+			"response": []
+		},
+		{
+			"name": "cities/{id}",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": []
+				},
+				"url": "{{base_url}}cities/1"
+			},
+			"response": []
+		},
+		{
+			"name": "hosts",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}hosts?search=fuad&paginate=20",
+					"host": [
+						"{{base_url}}hosts"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "fuad"
+						},
+						{
+							"key": "paginate",
+							"value": "20"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "hosts/{id}",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}hosts/1"
+			},
+			"response": []
+		},
+		{
+			"name": "host/verified/{id}",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}host/verified/1"
+			},
+			"response": []
+		},
+		{
+			"name": "properties/create",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}properties/create"
+			},
+			"response": []
+		},
+		{
+			"name": "property/list",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/list"
+			},
+			"response": []
+		},
+		{
+			"name": "property/toplist",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/toplist"
+			},
+			"response": []
+		},
+		{
+			"name": "property details",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}properties/7"
+			},
+			"response": []
+		},
+		{
+			"name": "Property Show",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/listshow/1"
+			},
+			"response": []
+		},
+		{
+			"name": "property/list details",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/listshow/1"
+			},
+			"response": []
+		},
+		{
+			"name": "property/offers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/offers"
+			},
+			"response": []
+		},
+		{
+			"name": "property/late-escape-deals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/late-escape-deals"
+			},
+			"response": []
+		},
+		{
+			"name": "property/vacation-rentals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/vacation-rentals"
+			},
+			"response": []
+		},
+		{
+			"name": "property/trending_destinations",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/trending_destinations"
+			},
+			"response": []
+		},
+		{
+			"name": "property/best-deals",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/best-deals"
+			},
+			"response": []
+		},
+		{
+			"name": "property/popular-with-travelers",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/popular-with-travelers"
+			},
+			"response": []
+		},
+		{
+			"name": "property/filter",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}property/filter?location_id=12",
+					"host": [
+						"{{base_url}}property"
+					],
+					"path": [
+						"filter"
+					],
+					"query": [
+						{
+							"key": "check_in",
+							"value": "2025-12-09",
+							"disabled": true
+						},
+						{
+							"key": "check_out",
+							"value": "2025-12-12",
+							"disabled": true
+						},
+						{
+							"key": "adult",
+							"value": "2",
+							"disabled": true
+						},
+						{
+							"key": "child",
+							"value": "1",
+							"disabled": true
+						},
+						{
+							"key": "page",
+							"value": "1",
+							"disabled": true
+						},
+						{
+							"key": "per_page",
+							"value": "10",
+							"disabled": true
+						},
+						{
+							"key": "location_id",
+							"value": "12"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "property/locations",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}property-locations?search=Dhaka",
+					"host": [
+						"{{base_url}}property-locations"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "Dhaka"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "explore/popular-cities",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}explore/popular-cities",
+					"host": [
+						"{{base_url}}explore"
+					],
+					"path": [
+						"popular-cities"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "Dhaka",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "property/locations create",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "name",
+							"value": "Gulshan-2",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "city_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "details",
+							"value": "Premium residential and commercial area.",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property-locations"
+			},
+			"response": []
+		},
+		{
+			"name": "property/locations update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "Mirpur",
+							"type": "text"
+						},
+						{
+							"key": "city_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"value": "gulshan.jpg",
+							"type": "text"
+						},
+						{
+							"key": "details",
+							"value": "test",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property-locations/1"
+			},
+			"response": []
+		},
+		{
+			"name": "User Id wise last draft",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property-draft/27/last"
+			},
+			"response": []
+		},
+		{
+			"name": "Property Draft Photo Delete",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}draft_photo_delete/5"
+			},
+			"response": []
+		},
+		{
+			"name": "Property Photo Delete",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "{{base_url}}property/property_photo_delete/5"
+			},
+			"response": []
+		},
+		{
+			"name": "property/draft-store",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Entire rental unit in Dhaka, Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "Entire rental unit in Dhaka, Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "Entire rental unit in Dhaka, Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "location_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "Entire rental unit in Dhaka, Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "Entire rental unit in Dhaka, Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:00:00",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:00:00",
+							"type": "text"
+						},
+						{
+							"key": "check_in_date",
+							"value": "2025-12-09",
+							"type": "text"
+						},
+						{
+							"key": "check_out_date",
+							"value": "2025-12-12",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property/draft-store"
+			},
+			"response": []
+		},
+		{
+			"name": "property/draft-update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "property_name",
+							"value": "Textasa All New",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property/update"
+			},
+			"response": []
+		},
+		{
+			"name": "property/draft-update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasatest",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property-draft/1"
+			},
+			"response": []
+		},
+		{
+			"name": "property/create",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property/create-store"
+			},
+			"response": []
+		},
+		{
+			"name": "property/draft-store Copy",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property/draft-store"
+			},
+			"response": []
+		},
+		{
+			"name": "properties/reviews",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}properties/11/reviews"
+			},
+			"response": []
+		},
+		{
+			"name": "property-statistics",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}property-statistics?filter=property_type&id=1",
+					"host": [
+						"{{base_url}}property-statistics"
+					],
+					"query": [
+						{
+							"key": "filter",
+							"value": "property_type"
+						},
+						{
+							"key": "id",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "properties/reviews list",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}properties/reviews/list"
+			},
+			"response": []
+		},
+		{
+			"name": "bookings/upcoming",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}bookings/upcoming?filter=today",
+					"host": [
+						"{{base_url}}bookings"
+					],
+					"path": [
+						"upcoming"
+					],
+					"query": [
+						{
+							"key": "filter",
+							"value": "today"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "property/user_bookings",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "property_name",
+							"value": "Textasa",
+							"type": "text"
+						},
+						{
+							"key": "property_type_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "star_rating_id",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "description",
+							"value": "hjhjb bjabjb nnad",
+							"type": "text"
+						},
+						{
+							"key": "street_address",
+							"value": "jhafk bjbashdb baskhjgk jashkjh",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "state_or_province",
+							"value": "klkj ,mlksma mk",
+							"type": "text"
+						},
+						{
+							"key": "postal_code",
+							"value": "5552",
+							"type": "text"
+						},
+						{
+							"key": "country_id",
+							"value": "10",
+							"type": "text"
+						},
+						{
+							"key": "additional_directions",
+							"value": "jlkjk kjlkj njlkjl",
+							"type": "text"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/WhatsApp Image 2025-04-30 at 06.44.50_ca8b422b.jpg"
+						},
+						{
+							"key": "photos[]",
+							"type": "file",
+							"src": "/D:/Fuad.fahim_Desktop_Mydoc/Desktop/Screenshot 2025-10-29 193747.png"
+						},
+						{
+							"key": "amenities_and_facilities",
+							"value": "[1,2]",
+							"type": "text"
+						},
+						{
+							"key": "base_price_per_night",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "currency_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "minimum_stay_nights",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "maximum_stay_nights",
+							"value": "3",
+							"type": "text"
+						},
+						{
+							"key": "enable_instant_booking",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "cancellation_policy_id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "check_in_time",
+							"value": "10:20 AM",
+							"type": "text"
+						},
+						{
+							"key": "check_out_time",
+							"value": "15:20 PM",
+							"type": "text"
+						}
+					]
+				},
+				"url": "{{base_url}}property/user_bookings"
+			},
+			"response": []
+		},
+		{
+			"name": "properties/reviews create",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"property_id\": 11,\r\n  \"rating\": 5,\r\n  \"review\": \"Amazing place, very clean and comfortable!\"\r\n}"
+				},
+				"url": "{{base_url}}property/reviews"
+			},
+			"response": []
+		},
+		{
+			"name": "properties/reviews update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"rating\": 4,\r\n  \"review\": \"Good stay, but room was slightly small.\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}property/reviews/1"
+			},
+			"response": []
+		},
+		{
+			"name": "properties/reviews delete",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"rating\": 4,\r\n  \"review\": \"Good stay, but room was slightly small.\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}property/reviews/1"
+			},
+			"response": []
+		},
+		{
+			"name": "property/bookings",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"rating\": 4,\r\n  \"review\": \"Good stay, but room was slightly small.\"\r\n}\r\n"
+				},
+				"url": {
+					"raw": "{{base_url}}property/bookings?property=The Emerald Hotel",
+					"host": [
+						"{{base_url}}property"
+					],
+					"path": [
+						"bookings"
+					],
+					"query": [
+						{
+							"key": "status",
+							"value": "pending",
+							"disabled": true
+						},
+						{
+							"key": "property",
+							"value": "The Emerald Hotel"
+						},
+						{
+							"key": "guest",
+							"value": "mustak",
+							"disabled": true
+						},
+						{
+							"key": "date_from",
+							"value": "2026-01-01",
+							"disabled": true
+						},
+						{
+							"key": "date_to",
+							"value": "2026-01-10",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "property/bookings create",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"user_id\": 22,\r\n  \"item_total\": 12000,\r\n  \"taxes\": 500,\r\n  \"discount\": 200,\r\n  \"service_fee\": 300,\r\n  \"total_payable\": 11800,\r\n  \"status\": \"pending\",\r\n    \"properties\": [\r\n    { \"property_id\": 11, \"check_in\": \"2025-12-12\", \"check_out\": \"2025-12-13\" },\r\n    { \"property_id\": 12, \"check_in\": \"2025-12-10\", \"check_out\": \"2025-12-12\" }\r\n    ]\r\n}\r\n"
+				},
+				"url": "{{base_url}}property/bookings"
+			},
+			"response": []
+		},
+		{
+			"name": "property/bookings update",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"check_in\": \"2025-12-10\",\r\n  \"check_out\": \"2025-12-13\",\r\n  \"amount\": 14000,\r\n  \"commission\": 1800,\r\n  \"status\": \"completed\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}property/bookings/1"
+			},
+			"response": []
+		},
+		{
+			"name": "property/bookings delete",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"check_in\": \"2025-12-10\",\r\n  \"check_out\": \"2025-12-13\",\r\n  \"amount\": 14000,\r\n  \"commission\": 1800,\r\n  \"status\": \"completed\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}property/bookings/1"
+			},
+			"response": []
+		},
+		{
+			"name": "Booking update status",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "PATCH",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"status\": \"cancelled\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}bookings/1/status"
+			},
+			"response": []
+		},
+		{
+			"name": "change-password",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"current_password\": \"12345678\",\r\n  \"new_password\": \"123456789\",\r\n  \"new_password_confirmation\": \"123456789\"\r\n}"
+				},
+				"url": "{{base_url}}change-password"
+			},
+			"response": []
+		},
+		{
+			"name": "host/update-profile",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "company_name",
+							"value": "Hausly Properties Ltd",
+							"type": "text"
+						},
+						{
+							"key": "business_address",
+							"value": "Level 5, Road 12, Gulshan",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "House 22, Road 10",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Dhaka",
+							"type": "text"
+						},
+						{
+							"key": "country",
+							"value": "Bangladesh",
+							"type": "text"
+						},
+						{
+							"key": "post_code",
+							"value": "1216",
+							"type": "text"
+						},
+						{
+							"key": "website",
+							"value": "https://hausly.com",
+							"type": "text"
+						},
+						{
+							"key": "photo",
+							"type": "file",
+							"src": "postman-cloud:///1efb2305-b430-4d30-a573-bb8fd3264e95"
+						}
+					]
+				},
+				"url": "{{base_url}}host/update-profile"
+			},
+			"response": []
+		},
+		{
+			"name": "contact-us",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"current_password\": \"12345678\",\r\n  \"new_password\": \"123456789\",\r\n  \"new_password_confirmation\": \"123456789\"\r\n}"
+				},
+				"url": "{{base_url}}contact-us"
+			},
+			"response": []
+		},
+		{
+			"name": "faqs",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"current_password\": \"12345678\",\r\n  \"new_password\": \"123456789\",\r\n  \"new_password_confirmation\": \"123456789\"\r\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}faqs?search=Booking",
+					"host": [
+						"{{base_url}}faqs"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "Booking"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "terms-conditions",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"current_password\": \"12345678\",\r\n  \"new_password\": \"123456789\",\r\n  \"new_password_confirmation\": \"123456789\"\r\n}"
+				},
+				"url": "{{base_url}}terms-conditions"
+			},
+			"response": []
+		},
+		{
+			"name": "privacy-policy",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"current_password\": \"12345678\",\r\n  \"new_password\": \"123456789\",\r\n  \"new_password_confirmation\": \"123456789\"\r\n}"
+				},
+				"url": "{{base_url}}privacy-policy"
+			},
+			"response": []
+		},
+		{
+			"name": "contact",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"first_name\": \"John\",\r\n  \"last_name\": \"Doe\",\r\n  \"email\": \"johndoe@example.com\",\r\n  \"phone\": \"+1234567890\",\r\n  \"subject\": \"Inquiry about your services\",\r\n  \"message\": \"Hello, I would like to know more about your services and pricing.\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}contact"
+			},
+			"response": []
+		},
+		{
+			"name": "contact-list",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"first_name\": \"John\",\r\n  \"last_name\": \"Doe\",\r\n  \"email\": \"johndoe@example.com\",\r\n  \"phone\": \"+1234567890\",\r\n  \"subject\": \"Inquiry about your services\",\r\n  \"message\": \"Hello, I would like to know more about your services and pricing.\"\r\n}\r\n"
+				},
+				"url": "{{base_url}}contact-list"
+			},
+			"response": []
+		},
+		{
+			"name": "properties/update-currency",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "{{hausly}}"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "sec-ch-ua-platform",
+						"value": "\"Windows\""
+					},
+					{
+						"key": "Referer",
+						"value": "https://app.acibd.com/"
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+					},
+					{
+						"key": "Accept",
+						"value": "application/json, text/plain, */*"
+					},
+					{
+						"key": "sec-ch-ua",
+						"value": "\"Chromium\";v=\"142\", \"Google Chrome\";v=\"142\", \"Not_A Brand\";v=\"99\""
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "sec-ch-ua-mobile",
+						"value": "?0"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "currency",
+							"value": "BDT",
+							"type": "text"
+						}
+					]
+				},
+				"url": "http://127.0.0.1:8000/api/properties/update-currency"
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": {
+			"token": "76624|N5pR1SXvCbItnVNuyoSPxyzfkcek0fESCXIsjvy9ff2d7897"
+		}
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": ""
+		}
+	]
+}

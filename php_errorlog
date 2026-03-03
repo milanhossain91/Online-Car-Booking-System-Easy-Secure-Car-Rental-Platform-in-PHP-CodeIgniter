@@ -1,0 +1,719 @@
+[07-Jan-2026 07:30:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:38:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:40:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:40:30 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:42:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:42:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:42:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:42:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:44:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:44:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:44:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:45:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Jan-2026 07:46:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/customer/www/app.hausly.com/public_html/vendor/composer/../phpseclib/phpseclib/phpseclib/bootstrap.php' (include_path='.:/usr/local/php82/pear') in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php(45): {closure}('decc78cc4436b12...', '/home/customer/...')
+#1 /home/customer/www/app.hausly.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitd2b6175089f568bf5122990e63a108f2::getLoader()
+#2 /home/customer/www/app.hausly.com/public_html/public/index.php(34): require('/home/customer/...')
+#3 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#4 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/composer/autoload_real.php on line 41
+[27-Jan-2026 08:32:59 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:33:14 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:37:53 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:40:33 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:40:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:25 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:26 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:26 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:26 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:26 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:26 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:26 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:27 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:27 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:27 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:27 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:28 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:35 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:38 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:38 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:38 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:39 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:41:39 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:06 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:07 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:08 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:08 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:08 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:08 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:08 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 08:42:19 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 09:13:42 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:30:10 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:32:36 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:32:47 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:32:53 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:33:02 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:33:17 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:38:32 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[27-Jan-2026 10:38:37 UTC] PHP Fatal error:  Uncaught BadMethodCallException: Method Illuminate\Foundation\Application::handleRequest does not exist. in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php:112
+Stack trace:
+#0 /home/customer/www/app.hausly.com/public_html/public/index.php(20): Illuminate\Foundation\Application->__call('handleRequest', Array)
+#1 /home/customer/www/app.hausly.com/public_html/server.php(21): require_once('/home/customer/...')
+#2 {main}
+  thrown in /home/customer/www/app.hausly.com/public_html/vendor/laravel/framework/src/Illuminate/Macroable/Traits/Macroable.php on line 112
+[02-Mar-2026 15:30:48 Asia/Dhaka] PHP Fatal error:  Cannot declare class App\Http\Controllers\Api\Admin\BookingController, because the name is already in use in /home/customer/www/app.hausly.com/public_html/app/Http/Controllers/Api/BookingController.php on line 12
+[02-Mar-2026 15:31:16 Asia/Dhaka] PHP Fatal error:  Cannot declare class App\Http\Controllers\Api\Admin\BookingController, because the name is already in use in /home/customer/www/app.hausly.com/public_html/app/Http/Controllers/Api/BookingController.php on line 12
+[02-Mar-2026 15:32:03 Asia/Dhaka] PHP Fatal error:  Cannot declare class App\Http\Controllers\Api\Admin\BookingController, because the name is already in use in /home/customer/www/app.hausly.com/public_html/app/Http/Controllers/Api/BookingController.php on line 12
